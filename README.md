@@ -1,6 +1,6 @@
 CARD STRATEGY GAME
 
-This game is an interactive strategy card game and is written in accordance with object-oriented programming. This game is written using java and JavaFX was used for the GUI.
+This game is an interactive strategy card game and is written in accordance with object-oriented programming. This game is written using java and Java Swing was used for the GUI.
 
 
 
